@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0001-two-sum) |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
+| [0942-di-string-match](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -31,6 +32,7 @@
 |  |
 | ------- |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
+| [0942-di-string-match](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -78,6 +80,7 @@
 ## String
 |  |
 | ------- |
+| [0942-di-string-match](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0942-di-string-match) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
@@ -105,4 +108,8 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+## Two Pointers
+|  |
+| ------- |
+| [0942-di-string-match](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0942-di-string-match) |
 <!---LeetCode Topics End-->
