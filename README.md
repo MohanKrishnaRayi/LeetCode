@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0001-two-sum) |
+| [0561-array-partition](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0942-di-string-match) |
@@ -32,6 +33,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
@@ -59,6 +61,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1710-maximum-units-on-a-truck](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -102,6 +105,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0561-array-partition) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Quicksort
