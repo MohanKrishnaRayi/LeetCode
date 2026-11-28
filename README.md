@@ -25,6 +25,7 @@
 ## Greedy
 |  |
 | ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1323-maximum-69-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
@@ -63,6 +64,7 @@
 ## String
 |  |
 | ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 ## Math
@@ -74,5 +76,6 @@
 ## Counting Sort
 |  |
 | ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
