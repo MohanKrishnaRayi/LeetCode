@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0001-two-sum) |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1710-maximum-units-on-a-truck](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
@@ -30,6 +31,7 @@
 |  |
 | ------- |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
+| [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
@@ -52,6 +54,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1710-maximum-units-on-a-truck](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -84,6 +87,7 @@
 ## Math
 |  |
 | ------- |
+| [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1323-maximum-69-number) |
 | [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
@@ -93,4 +97,12 @@
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
