@@ -24,6 +24,7 @@
 ## Greedy
 |  |
 | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -58,10 +59,12 @@
 ## String
 |  |
 | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 ## Math
 |  |
 | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Counting Sort
 |  |
