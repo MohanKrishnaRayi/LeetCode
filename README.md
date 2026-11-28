@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0001-two-sum) |
+| [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1710-maximum-units-on-a-truck](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -26,6 +27,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1323-maximum-69-number) |
