@@ -21,6 +21,7 @@
 ## Greedy
 |  |
 | ------- |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -29,6 +30,7 @@
 ## Sorting
 |  |
 | ------- |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
@@ -49,4 +51,8 @@
 |  |
 | ------- |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2224-minimum-number-of-operations-to-convert-time) |
+## Math
+|  |
+| ------- |
+| [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 <!---LeetCode Topics End-->
