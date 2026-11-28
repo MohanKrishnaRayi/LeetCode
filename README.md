@@ -33,6 +33,7 @@
 | [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1323-maximum-69-number) |
 | [1710-maximum-units-on-a-truck](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1710-maximum-units-on-a-truck) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
@@ -73,6 +74,7 @@
 |  |
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2027-minimum-moves-to-convert-string](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/2027-minimum-moves-to-convert-string) |
