@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0001-two-sum) |
+| [0605-can-place-flowers](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0976-largest-perimeter-triangle) |
@@ -31,6 +32,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/MohanKrishnaRayi/LeetCode/tree/master/0942-di-string-match) |
